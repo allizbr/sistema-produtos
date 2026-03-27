@@ -1,0 +1,83 @@
+:root {
+    --brand: #0f766e;
+    --brand-dark: #115e59;
+    --brand-soft: #ccfbf1;
+    --ink: #0f172a;
+    --surface: #f8fafc;
+}
+
+body {
+    min-height: 100vh;
+    color: var(--ink);
+    background:
+        radial-gradient(circle at top right, rgba(20, 184, 166, 0.18), transparent 28%),
+        linear-gradient(180deg, #f8fafc 0%, #eef6f7 100%);
+}
+
+.navbar.bg-primary {
+    background: linear-gradient(135deg, var(--brand) 0%, var(--brand-dark) 100%) !important;
+}
+
+.card {
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    border-radius: 1.25rem;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(6px);
+}
+
+.shadow-soft {
+    box-shadow: 0 1.2rem 2.5rem rgba(15, 23, 42, 0.08);
+}
+
+.auth-wrapper {
+    min-height: calc(100vh - 76px);
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+.table thead th {
+    background: #ecfeff;
+    color: var(--brand-dark);
+    border-bottom: 0;
+}
+
+.btn-primary {
+    background-color: var(--brand);
+    border-color: var(--brand);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--brand-dark);
+    border-color: var(--brand-dark);
+}
+
+.btn-success {
+    background-color: #15803d;
+    border-color: #15803d;
+}
+
+.empty-state {
+    border: 2px dashed #bae6fd;
+    border-radius: 1rem;
+    background: linear-gradient(180deg, #f0fdfa 0%, #ffffff 100%);
+}
+
+.section-intro {
+    background: linear-gradient(135deg, rgba(15, 118, 110, 0.12), rgba(255, 255, 255, 0.95));
+    border: 1px solid rgba(15, 118, 110, 0.12);
+}
+
+.badge-soft {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    background: var(--brand-soft);
+    color: var(--brand-dark);
+    font-weight: 600;
+}
