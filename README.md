@@ -1,15 +1,19 @@
 # Mini Sistema de Gestão de Produtos
 
-Este projeto foi desenvolvido como um sistema web simples para gerenciar produtos e fornecedores. A aplicação foi feita em PHP puro, com MySQL usando PDO, Bootstrap na interface, algumas interações com AJAX e uma cesta de produtos controlada por `SESSION`.
+Este projeto foi desenvolvido como trabalho para a faculdade, com o objetivo de aplicar na prática conceitos de desenvolvimento web, programação orientada a objetos e integração com banco de dados.
 
-A proposta foi criar um sistema funcional e organizado com orientação a objetos, permitindo praticar conceitos importantes de desenvolvimento web de forma direta.
+A aplicação consiste em um sistema web simples para gerenciar produtos e fornecedores, feito em PHP puro, com MySQL usando PDO, Bootstrap na interface, interações com AJAX e uma cesta de produtos controlada por `SESSION`.
+
+## Objetivo do trabalho
+
+A proposta foi desenvolver um sistema funcional e organizado, permitindo praticar operações de cadastro, listagem, edição e exclusão, além de trabalhar conceitos como autenticação, sessões, relacionamento entre objetos e estruturação do projeto em camadas.
 
 ## Configuração padrão do banco
 
 - Host: `localhost`
 - Porta: `3306`
 - Usuário: `root`
-- Senha: 
+- Senha: em branco
 
 ## Organização do projeto
 
